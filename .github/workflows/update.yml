@@ -1,0 +1,46 @@
+name: Daten-Update
+
+on:
+  schedule:
+    - cron: "30 6 * * 1-5" # Montag bis Freitag, 06:30 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daten-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python 3.11 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+
+      - name: Kurse laden
+        run: python fetch.py
+
+      - name: Änderungen committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          # Nur Zeitstempel/Log geändert? Dann kein Commit.
+          if git diff --cached --quiet -- data/ ':!data/updated.txt' ':!data/errors.log'; then
+            echo "Keine neuen Kursdaten – kein Commit."
+            exit 0
+          fi
+          git commit -m "Daten-Update $(date -u +%Y-%m-%d)"
+          git push
