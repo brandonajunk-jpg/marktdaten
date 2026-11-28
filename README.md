@@ -51,6 +51,51 @@ Hinweise zu den Kursdaten:
 
 Bei Volatilitätsindizes und Zinsen ist die realisierte Volatilität rechnerisch korrekt, aber wenig aussagekräftig.
 
+## Analyse-Tabellen (`analytics.py`)
+
+Läuft im Workflow direkt nach `fetch.py`, für alle Instrumente mit mindestens 10 Jahren Historie.
+Alle Werte sind **historische Häufigkeiten**, keine Prognosen.
+
+**Regime-Buckets** (gelten für alle Tabellen mit Basis `regime`): Abstand zum Allzeithoch
+`0-2`, `2-5`, `5-10`, `10-20`, `>20` % **und** realisierte 20-Tage-Vola `<12`, `12-18`, `18-25`, `>25` %.
+Basis `regime` = nur historische Tage, die in beiden Buckets mit dem heutigen Tag übereinstimmen.
+
+### `touch_up.csv` / `touch_down.csv`
+
+Anteil der historischen Tage, an denen ausgehend vom Schlusskurs der **Tageshöchstkurs** (up) bzw.
+**Tagestiefstkurs** (down) innerhalb der nächsten N Handelstage die Schwelle mindestens einmal berührt hat.
+Liefert die Quelle für frühe Jahre keine Hoch/Tief-Werte, wird der Schlusskurs verwendet.
+
+| Spalte | Bedeutung |
+|---|---|
+| `name` | Instrument |
+| `richtung` | `up` oder `down` |
+| `schwelle_pct` | 3, 5, 7.5, 10, 12.5, 15, 20, 25, 30 |
+| `horizont_tage` | 21, 42, 63, 84, 105, 126 Handelstage |
+| `basis` | `alle` (seit Beginn), `seit2010`, `regime` |
+| `wahrscheinlichkeit_pct` | Anteil der Starttage mit Berührung in % |
+| `anzahl_tage` | Anzahl ausgewerteter Starttage (überlappende Fenster) |
+| `anzahl_unabhaengige_episoden` | Anzahl nicht überlappender Fenster – das ist die eigentliche Stichprobengröße; unter ca. 20 ist der Wert wenig belastbar |
+
+### `regime.csv`
+
+Eine Zeile pro Instrument: `datum`, `schluss`, `abstand_ath_pct`, `abstand_52w_hoch_pct`, `abstand_52w_tief_pct`,
+`sma50`, `sma200`, `ueber_sma200` (ja/nein), `rsi14` (Wilder), `vol_20t`, `vol_60t` (annualisiert, %),
+`vol_perzentil_10j` (Rang der heutigen 20-Tage-Vola unter allen Tagen der letzten 10 Jahre, 0–100),
+`drawdown_pct` (Abstand zum höchsten Schlusskurs), `perf_1w_pct` / `perf_1m_pct` / `perf_3m_pct`
+(5 / 21 / 63 Handelstage), `bucket_ath`, `bucket_vol`.
+
+### `drift.csv`
+
+Verteilung der Rendite (Schluss zu Schluss, in %) nach `horizont_tage` 21 / 63 / 126 für `basis` `alle`
+und `regime`: `p5_pct`, `p25_pct`, `p50_pct`, `p75_pct`, `p95_pct`, `mittelwert_pct`, `anzahl_tage`,
+`anzahl_unabhaengige_episoden`.
+
+Links: [touch_up.csv](https://raw.githubusercontent.com/brandonajunk-jpg/marktdaten/main/data/touch_up.csv) ·
+[touch_down.csv](https://raw.githubusercontent.com/brandonajunk-jpg/marktdaten/main/data/touch_down.csv) ·
+[regime.csv](https://raw.githubusercontent.com/brandonajunk-jpg/marktdaten/main/data/regime.csv) ·
+[drift.csv](https://raw.githubusercontent.com/brandonajunk-jpg/marktdaten/main/data/drift.csv)
+
 ## Instrumente und Raw-Links
 
 Basis: `https://raw.githubusercontent.com/brandonajunk-jpg/marktdaten/main/data/` + Dateiname

@@ -44,6 +44,9 @@ jobs:
             python fetch.py
           fi
 
+      - name: Analyse-Tabellen berechnen
+        run: python analytics.py
+
       - name: Änderungen committen
         run: |
           git config user.name "github-actions[bot]"
