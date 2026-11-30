@@ -1,18 +1,18 @@
 name,bezeichnung,kategorie,symbol,quelle,status,erstes_datum,letztes_datum,anzahl_tage
-dax,DAX,index,^GDAXI,yahoo,ok,1987-12-30,2026-11-27,9842
-mdax,MDAX,index,^MDAXI,yahoo,ok,1996-02-29,2026-11-27,7796
-tecdax,TecDAX,index,^TECDAX,yahoo,ok,1998-01-02,2026-11-27,7341
-eurostoxx50,Euro Stoxx 50,index,^STOXX50E,yahoo,ok,2007-03-30,2026-11-27,4931
+dax,DAX,index,^GDAXI,yahoo,ok,1987-12-30,2026-11-30,9843
+mdax,MDAX,index,^MDAXI,yahoo,ok,1996-02-29,2026-11-30,7797
+tecdax,TecDAX,index,^TECDAX,yahoo,ok,1998-01-02,2026-11-30,7342
+eurostoxx50,Euro Stoxx 50,index,^STOXX50E,yahoo,ok,2007-03-30,2026-11-30,4932
 eurostoxx_banks,Euro Stoxx Banks,index,,,fehlt,,,0
 sp500,S&P 500,index,^GSPC,yahoo,ok,1927-12-30,2026-11-27,24845
 nasdaq100,Nasdaq 100,index,^NDX,yahoo,ok,1985-10-01,2026-11-27,10370
 dowjones,Dow Jones,index,^DJI,yahoo,ok,1992-01-02,2026-11-27,8789
 nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-11-30,15216
-smi,SMI,index,^SSMI,yahoo,ok,1990-11-09,2026-11-27,9054
-cac40,CAC 40,index,^FCHI,yahoo,ok,1990-03-01,2026-11-27,9334
-ftse100,FTSE 100,index,^FTSE,yahoo,ok,1984-01-03,2026-11-27,10840
+smi,SMI,index,^SSMI,yahoo,ok,1990-11-09,2026-11-30,9055
+cac40,CAC 40,index,^FCHI,yahoo,ok,1990-03-01,2026-11-30,9335
+ftse100,FTSE 100,index,^FTSE,yahoo,ok,1984-01-03,2026-11-30,10841
 hangseng,Hang Seng,index,^HSI,yahoo,ok,1986-12-31,2026-11-30,9851
-vix,VIX,volatilitaet,^VIX,yahoo,ok,1990-01-02,2026-11-27,9298
+vix,VIX,volatilitaet,^VIX,yahoo,ok,1990-01-02,2026-11-30,9299
 vxn,VXN,volatilitaet,^VXN,yahoo,ok,2001-01-23,2026-11-27,6501
 vix9d,VIX9D,volatilitaet,^VIX9D,yahoo,ok,2011-01-03,2026-11-27,4000
 vix3m,VIX3M,volatilitaet,^VIX3M,yahoo,ok,2006-07-17,2026-11-27,5125
@@ -31,15 +31,15 @@ eurusd,EUR/USD,devisen,EURUSD=X,yahoo,ok,2003-12-01,2026-11-30,5967
 usdjpy,USD/JPY,devisen,JPY=X,yahoo,ok,1996-10-30,2026-11-30,7801
 eurchf,EUR/CHF,devisen,EURCHF=X,yahoo,ok,2003-01-23,2026-11-30,6190
 us10y,US 10J Rendite (in %),zins,^TNX,yahoo,ok,1962-01-02,2026-11-27,16215
-sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-11-27,4802
-sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-11-27,4802
-sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-11-27,4801
-sektor_versicherungen,Sektor Versicherungen (ETF EXH5),sektor_etf,EXH5.DE,yahoo,ok,2008-01-02,2026-11-27,4802
-sap,SAP,aktie,SAP.DE,yahoo,ok,1998-04-09,2026-11-27,7329
-siemens,Siemens,aktie,SIE.DE,yahoo,ok,1996-11-08,2026-11-27,7698
-allianz,Allianz,aktie,ALV.DE,yahoo,ok,1996-12-16,2026-11-27,7672
-rheinmetall,Rheinmetall,aktie,RHM.DE,yahoo,ok,1998-08-05,2026-11-27,7245
-telekom,Deutsche Telekom,aktie,DTE.DE,yahoo,ok,1996-11-18,2026-11-27,7692
+sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-11-30,4803
+sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-11-30,4803
+sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-11-30,4802
+sektor_versicherungen,Sektor Versicherungen (ETF EXH5),sektor_etf,EXH5.DE,yahoo,ok,2008-01-02,2026-11-30,4803
+sap,SAP,aktie,SAP.DE,yahoo,ok,1998-04-09,2026-11-30,7330
+siemens,Siemens,aktie,SIE.DE,yahoo,ok,1996-11-08,2026-11-30,7699
+allianz,Allianz,aktie,ALV.DE,yahoo,ok,1996-12-16,2026-11-30,7673
+rheinmetall,Rheinmetall,aktie,RHM.DE,yahoo,ok,1998-08-05,2026-11-30,7246
+telekom,Deutsche Telekom,aktie,DTE.DE,yahoo,ok,1996-11-18,2026-11-30,7693
 nvidia,Nvidia,aktie,NVDA,yahoo,ok,1999-01-22,2026-11-27,7006
 microsoft,Microsoft,aktie,MSFT,yahoo,ok,1986-03-13,2026-11-27,10257
 apple,Apple,aktie,AAPL,yahoo,ok,1980-12-12,2026-11-27,11583
