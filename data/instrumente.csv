@@ -31,10 +31,10 @@ eurusd,EUR/USD,devisen,EURUSD=X,yahoo,ok,2003-12-01,2026-12-03,5970
 usdjpy,USD/JPY,devisen,JPY=X,yahoo,ok,1996-10-30,2026-12-03,7804
 eurchf,EUR/CHF,devisen,EURCHF=X,yahoo,ok,2003-01-23,2026-12-03,6193
 us10y,US 10J Rendite (in %),zins,^TNX,yahoo,ok,1962-01-02,2026-12-02,16218
-sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-12-03,4805
-sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-12-03,4805
-sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-12-03,4804
-sektor_versicherungen,Sektor Versicherungen (ETF EXH5),sektor_etf,EXH5.DE,yahoo,ok,2008-01-02,2026-12-03,4805
+sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-12-03,4806
+sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-12-03,4806
+sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-12-03,4805
+sektor_versicherungen,Sektor Versicherungen (ETF EXH5),sektor_etf,EXH5.DE,yahoo,ok,2008-01-02,2026-12-03,4806
 sap,SAP,aktie,SAP.DE,yahoo,ok,1998-04-09,2026-12-03,7333
 siemens,Siemens,aktie,SIE.DE,yahoo,ok,1996-11-08,2026-12-03,7702
 allianz,Allianz,aktie,ALV.DE,yahoo,ok,1996-12-16,2026-12-03,7676
