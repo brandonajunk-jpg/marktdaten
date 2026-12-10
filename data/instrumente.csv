@@ -31,15 +31,15 @@ eurusd,EUR/USD,devisen,EURUSD=X,yahoo,ok,2003-12-01,2026-12-10,5975
 usdjpy,USD/JPY,devisen,JPY=X,yahoo,ok,1996-10-30,2026-12-10,7809
 eurchf,EUR/CHF,devisen,EURCHF=X,yahoo,ok,2003-01-23,2026-12-10,6198
 us10y,US 10J Rendite (in %),zins,^TNX,yahoo,ok,1962-01-02,2026-12-09,16223
-sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-12-10,4810
-sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-12-10,4810
-sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-12-10,4809
-sektor_versicherungen,Sektor Versicherungen (ETF EXH5),sektor_etf,EXH5.DE,yahoo,ok,2008-01-02,2026-12-10,4810
-sap,SAP,aktie,SAP.DE,yahoo,ok,1998-04-09,2026-12-10,7337
-siemens,Siemens,aktie,SIE.DE,yahoo,ok,1996-11-08,2026-12-10,7706
-allianz,Allianz,aktie,ALV.DE,yahoo,ok,1996-12-16,2026-12-10,7680
-rheinmetall,Rheinmetall,aktie,RHM.DE,yahoo,ok,1998-08-05,2026-12-10,7253
-telekom,Deutsche Telekom,aktie,DTE.DE,yahoo,ok,1996-11-18,2026-12-10,7700
+sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-12-10,4811
+sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-12-10,4811
+sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-12-10,4810
+sektor_versicherungen,Sektor Versicherungen (ETF EXH5),sektor_etf,EXH5.DE,yahoo,ok,2008-01-02,2026-12-10,4811
+sap,SAP,aktie,SAP.DE,yahoo,ok,1998-04-09,2026-12-10,7338
+siemens,Siemens,aktie,SIE.DE,yahoo,ok,1996-11-08,2026-12-10,7707
+allianz,Allianz,aktie,ALV.DE,yahoo,ok,1996-12-16,2026-12-10,7681
+rheinmetall,Rheinmetall,aktie,RHM.DE,yahoo,ok,1998-08-05,2026-12-10,7254
+telekom,Deutsche Telekom,aktie,DTE.DE,yahoo,ok,1996-11-18,2026-12-10,7701
 nvidia,Nvidia,aktie,NVDA,yahoo,ok,1999-01-22,2026-12-09,7014
 microsoft,Microsoft,aktie,MSFT,yahoo,ok,1986-03-13,2026-12-09,10265
 apple,Apple,aktie,AAPL,yahoo,ok,1980-12-12,2026-12-09,11591
