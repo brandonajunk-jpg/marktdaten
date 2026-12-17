@@ -4,21 +4,21 @@ mdax,MDAX,index,^MDAXI,yahoo,ok,1996-02-29,2026-12-17,7810
 tecdax,TecDAX,index,^TECDAX,yahoo,ok,1998-01-02,2026-12-17,7355
 eurostoxx50,Euro Stoxx 50,index,^STOXX50E,yahoo,ok,2007-03-30,2026-12-17,4945
 eurostoxx_banks,Euro Stoxx Banks,index,,,fehlt,,,0
-sp500,S&P 500,index,^GSPC,yahoo,ok,1927-12-30,2026-12-16,24858
-nasdaq100,Nasdaq 100,index,^NDX,yahoo,ok,1985-10-01,2026-12-16,10383
-dowjones,Dow Jones,index,^DJI,yahoo,ok,1992-01-02,2026-12-16,8802
-nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-12-17,15229
+sp500,S&P 500,index,^GSPC,yahoo,ok,1927-12-30,2026-12-17,24859
+nasdaq100,Nasdaq 100,index,^NDX,yahoo,ok,1985-10-01,2026-12-17,10384
+dowjones,Dow Jones,index,^DJI,yahoo,ok,1992-01-02,2026-12-17,8803
+nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-12-16,15228
 smi,SMI,index,^SSMI,yahoo,ok,1990-11-09,2026-12-17,9068
 cac40,CAC 40,index,^FCHI,yahoo,ok,1990-03-01,2026-12-17,9348
 ftse100,FTSE 100,index,^FTSE,yahoo,ok,1984-01-03,2026-12-17,10854
 hangseng,Hang Seng,index,^HSI,yahoo,ok,1986-12-31,2026-12-17,9864
 vix,VIX,volatilitaet,^VIX,yahoo,ok,1990-01-02,2026-12-17,9312
-vxn,VXN,volatilitaet,^VXN,yahoo,ok,2001-01-23,2026-12-16,6514
-vix9d,VIX9D,volatilitaet,^VIX9D,yahoo,ok,2011-01-03,2026-12-16,4013
-vix3m,VIX3M,volatilitaet,^VIX3M,yahoo,ok,2006-07-17,2026-12-16,5138
-move,MOVE (Anleihen-Vola),volatilitaet,^MOVE,yahoo,ok,2002-11-12,2026-12-16,5958
-gvz,Gold-Vola GVZ,volatilitaet,^GVZ,yahoo,ok,2008-06-03,2026-12-16,4665
-ovx,Öl-Vola OVX,volatilitaet,^OVX,yahoo,ok,2007-05-10,2026-12-16,4933
+vxn,VXN,volatilitaet,^VXN,yahoo,ok,2001-01-23,2026-12-17,6515
+vix9d,VIX9D,volatilitaet,^VIX9D,yahoo,ok,2011-01-03,2026-12-17,4014
+vix3m,VIX3M,volatilitaet,^VIX3M,yahoo,ok,2006-07-17,2026-12-17,5139
+move,MOVE (Anleihen-Vola),volatilitaet,^MOVE,yahoo,ok,2002-11-12,2026-12-17,5959
+gvz,Gold-Vola GVZ,volatilitaet,^GVZ,yahoo,ok,2008-06-03,2026-12-17,4666
+ovx,Öl-Vola OVX,volatilitaet,^OVX,yahoo,ok,2007-05-10,2026-12-17,4934
 vhsi,VHSI,volatilitaet,^HSIL,yahoo,ok,2003-06-19,2026-12-17,5793
 vstoxx,VSTOXX,volatilitaet,,,fehlt,,,0
 vdax_new,VDAX-NEW,volatilitaet,,,fehlt,,,0
@@ -30,7 +30,7 @@ brent,Brent (Future),rohstoff,BZ=F,yahoo,ok,2007-07-30,2026-12-17,4827
 eurusd,EUR/USD,devisen,EURUSD=X,yahoo,ok,2003-12-01,2026-12-17,5980
 usdjpy,USD/JPY,devisen,JPY=X,yahoo,ok,1996-10-30,2026-12-17,7814
 eurchf,EUR/CHF,devisen,EURCHF=X,yahoo,ok,2003-01-23,2026-12-17,6203
-us10y,US 10J Rendite (in %),zins,^TNX,yahoo,ok,1962-01-02,2026-12-16,16228
+us10y,US 10J Rendite (in %),zins,^TNX,yahoo,ok,1962-01-02,2026-12-17,16229
 sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-12-17,4816
 sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-12-17,4816
 sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-12-17,4815
@@ -40,6 +40,6 @@ siemens,Siemens,aktie,SIE.DE,yahoo,ok,1996-11-08,2026-12-17,7712
 allianz,Allianz,aktie,ALV.DE,yahoo,ok,1996-12-16,2026-12-17,7686
 rheinmetall,Rheinmetall,aktie,RHM.DE,yahoo,ok,1998-08-05,2026-12-17,7259
 telekom,Deutsche Telekom,aktie,DTE.DE,yahoo,ok,1996-11-18,2026-12-17,7706
-nvidia,Nvidia,aktie,NVDA,yahoo,ok,1999-01-22,2026-12-16,7019
-microsoft,Microsoft,aktie,MSFT,yahoo,ok,1986-03-13,2026-12-16,10270
-apple,Apple,aktie,AAPL,yahoo,ok,1980-12-12,2026-12-16,11596
+nvidia,Nvidia,aktie,NVDA,yahoo,ok,1999-01-22,2026-12-17,7020
+microsoft,Microsoft,aktie,MSFT,yahoo,ok,1986-03-13,2026-12-17,10271
+apple,Apple,aktie,AAPL,yahoo,ok,1980-12-12,2026-12-17,11597
