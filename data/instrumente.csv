@@ -11,7 +11,7 @@ nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-12-18,15230
 smi,SMI,index,^SSMI,yahoo,ok,1990-11-09,2026-12-21,9070
 cac40,CAC 40,index,^FCHI,yahoo,ok,1990-03-01,2026-12-21,9350
 ftse100,FTSE 100,index,^FTSE,yahoo,ok,1984-01-03,2026-12-21,10856
-hangseng,Hang Seng,index,^HSI,yahoo,ok,1986-12-31,2026-12-21,9866
+hangseng,Hang Seng,index,^HSI,yahoo,ok,1986-12-31,2026-12-18,9865
 vix,VIX,volatilitaet,^VIX,yahoo,ok,1990-01-02,2026-12-21,9314
 vxn,VXN,volatilitaet,^VXN,yahoo,ok,2001-01-23,2026-12-21,6517
 vix9d,VIX9D,volatilitaet,^VIX9D,yahoo,ok,2011-01-03,2026-12-21,4016
@@ -19,7 +19,7 @@ vix3m,VIX3M,volatilitaet,^VIX3M,yahoo,ok,2006-07-17,2026-12-21,5141
 move,MOVE (Anleihen-Vola),volatilitaet,^MOVE,yahoo,ok,2002-11-12,2026-12-21,5961
 gvz,Gold-Vola GVZ,volatilitaet,^GVZ,yahoo,ok,2008-06-03,2026-12-21,4668
 ovx,Öl-Vola OVX,volatilitaet,^OVX,yahoo,ok,2007-05-10,2026-12-21,4936
-vhsi,VHSI,volatilitaet,^HSIL,yahoo,ok,2003-06-19,2026-12-21,5795
+vhsi,VHSI,volatilitaet,^HSIL,yahoo,ok,2003-06-19,2026-12-18,5794
 vstoxx,VSTOXX,volatilitaet,,,fehlt,,,0
 vdax_new,VDAX-NEW,volatilitaet,,,fehlt,,,0
 nikkei_vi,Nikkei VI,volatilitaet,,,fehlt,,,0
