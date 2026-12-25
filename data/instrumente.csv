@@ -7,7 +7,7 @@ eurostoxx_banks,Euro Stoxx Banks,index,,,fehlt,,,0
 sp500,S&P 500,index,^GSPC,yahoo,ok,1927-12-30,2026-12-24,24864
 nasdaq100,Nasdaq 100,index,^NDX,yahoo,ok,1985-10-01,2026-12-24,10389
 dowjones,Dow Jones,index,^DJI,yahoo,ok,1992-01-02,2026-12-24,8808
-nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-12-23,15233
+nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-12-25,15235
 smi,SMI,index,^SSMI,yahoo,ok,1990-11-09,2026-12-23,9072
 cac40,CAC 40,index,^FCHI,yahoo,ok,1990-03-01,2026-12-24,9353
 ftse100,FTSE 100,index,^FTSE,yahoo,ok,1984-01-03,2026-12-24,10859
@@ -27,10 +27,10 @@ vsmi,VSMI,volatilitaet,,,fehlt,,,0
 gold,Gold (Future),rohstoff,GC=F,yahoo,ok,2000-08-30,2026-12-24,6606
 silber,Silber (Future),rohstoff,SI=F,yahoo,ok,2000-08-30,2026-12-24,6607
 brent,Brent (Future),rohstoff,BZ=F,yahoo,ok,2007-07-30,2026-12-24,4832
-eurusd,EUR/USD,devisen,EURUSD=X,yahoo,ok,2003-12-01,2026-12-24,5985
-usdjpy,USD/JPY,devisen,JPY=X,yahoo,ok,1996-10-30,2026-12-24,7819
-eurchf,EUR/CHF,devisen,EURCHF=X,yahoo,ok,2003-01-23,2026-12-24,6208
-us10y,US 10J Rendite (in %),zins,^TNX,yahoo,ok,1962-01-02,2026-12-23,16233
+eurusd,EUR/USD,devisen,EURUSD=X,yahoo,ok,2003-12-01,2026-12-25,5986
+usdjpy,USD/JPY,devisen,JPY=X,yahoo,ok,1996-10-30,2026-12-25,7820
+eurchf,EUR/CHF,devisen,EURCHF=X,yahoo,ok,2003-01-23,2026-12-25,6209
+us10y,US 10J Rendite (in %),zins,^TNX,yahoo,ok,1962-01-02,2026-12-24,16234
 sektor_banken,Sektor Banken (ETF EXX1),sektor_etf,EXX1.DE,yahoo,ok,2008-01-02,2026-12-23,4818
 sektor_autos,Sektor Autos (ETF EXV5),sektor_etf,EXV5.DE,yahoo,ok,2008-01-02,2026-12-23,4818
 sektor_technologie,Sektor Technologie (ETF EXV3),sektor_etf,EXV3.DE,yahoo,ok,2008-01-02,2026-12-23,4817
