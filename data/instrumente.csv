@@ -7,7 +7,7 @@ eurostoxx_banks,Euro Stoxx Banks,index,,,fehlt,,,0
 sp500,S&P 500,index,^GSPC,yahoo,ok,1927-12-30,2026-12-24,24864
 nasdaq100,Nasdaq 100,index,^NDX,yahoo,ok,1985-10-01,2026-12-24,10389
 dowjones,Dow Jones,index,^DJI,yahoo,ok,1992-01-02,2026-12-24,8808
-nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-12-25,15235
+nikkei225,Nikkei 225,index,^N225,yahoo,ok,1965-01-05,2026-12-24,15234
 smi,SMI,index,^SSMI,yahoo,ok,1990-11-09,2026-12-23,9072
 cac40,CAC 40,index,^FCHI,yahoo,ok,1990-03-01,2026-12-24,9353
 ftse100,FTSE 100,index,^FTSE,yahoo,ok,1984-01-03,2026-12-24,10859
